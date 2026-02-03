@@ -1,0 +1,20 @@
+# Voice processing dependencies
+openai>=1.0.0
+elevenlabs>=0.2.26
+pyaudio>=0.2.11
+pygame>=2.5.0
+wave
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Web interface
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Audio processing
+pydub>=0.25.1
+numpy>=1.24.0
+
+# Optional: For better audio quality
+soundfile>=0.12.1
+librosa>=0.10.0
